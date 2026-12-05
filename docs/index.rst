@@ -8,4 +8,5 @@ SpaNHDA Documentation and Tutorials
    :maxdepth: 3
    :caption: Tutorials
 
-   Tutorials_Human_Breast_Cancer_full_panel
+   Tutorial 1_HBC_full_panel
+   Tutorial 2_SCC_for_distant_experiment
