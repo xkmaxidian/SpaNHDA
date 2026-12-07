@@ -18,6 +18,7 @@ Additional dependencies for SpaNHDA, along with the packages required for cell t
 
 ```bash
 python -m pip install \
+    -c requirements.txt \
     cellcharter==0.3.3 \
     SpatialGlue==1.1.5 \
     squidpy==1.6.2 \
@@ -46,7 +47,10 @@ python -m pip install \
     igraph==0.11.8 \
     scikit-misc==0.3.1 \
     requests==2.32.3 \
-    faiss-cpu==1.9.0.post1
+    faiss-cpu==1.9.0.post1 \
+    ome-zarr==0.11.1 \
+    geopandas==1.1.4 \
+    xarray-dataclasses==1.9.1
 ```
 Before installing torch-cluster, please check your PyTorch and CUDA version:
   ```bash
@@ -54,8 +58,22 @@ Before installing torch-cluster, please check your PyTorch and CUDA version:
   ```
 If you are using PyTorch 2.2.2 with CUDA 12.1, install torch-cluster using the following command:
   ```bash
-  pip install "torch-cluster==1.6.3" --only-binary=:all: -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
+  python -m pip install "torch-cluster==1.6.3+pt24cu121" --only-binary=:all: -f https://data.pyg.org/whl/torch-2.4.0+cu121.html
   ```
+Next, install the CUDA-enabled JAX packages and additional dependencies using the following command:
+```bash
+python -m pip install \
+    "jax-cuda12-plugin[with-cuda]==0.4.35" \
+    "jax-cuda12-pjrt==0.4.35" \
+    "nvidia-cuda-nvcc-cu12==12.3.107" \
+    "nvidia-nvjitlink-cu12==12.3.101" \
+    "ome-zarr==0.11.1" \
+    "geopandas==1.1.4" \
+    "xarray-dataclasses==1.9.1" \
+    "torch-cluster==1.6.3+pt24cu121" \
+    --only-binary=torch-cluster \
+    -f https://data.pyg.org/whl/torch-2.4.0+cu121.html
+```
 For further usage instructions and tutorials, please refer to the following link:
   [Read the Docs](https://spanhda.readthedocs.io/en/latest/).
 # License
