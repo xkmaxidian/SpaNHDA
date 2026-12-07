@@ -40,6 +40,7 @@ python -m pip install \
     xarray==2024.7.0 \
     fsspec==2023.6.0 \
     s3fs==2023.6.0 \
+    openpyxl==3.1.5 \
     spatial-image==1.1.0 \
     multiscale-spatial-image==1.0.1 \
     datashader==0.16.3 \
