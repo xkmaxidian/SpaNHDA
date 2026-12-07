@@ -54,9 +54,7 @@ Before installing torch-cluster, please check your PyTorch and CUDA version:
   ```
 If you are using PyTorch 2.2.2 with CUDA 12.1, install torch-cluster using the following command:
   ```bash
-  python -m pip install "torch-cluster==1.6.3" \
-      --only-binary=:all: \
-      -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
+  pip install "torch-cluster==1.6.3" --only-binary=:all: -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
   ```
 For further usage instructions and tutorials, please refer to the following link:
   [Read the Docs](https://spanhda.readthedocs.io/en/latest/).
