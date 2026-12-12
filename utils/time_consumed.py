@@ -20,7 +20,6 @@ class RuntimeMemoryMonitor:
             return psutil.Process(os.getpid()).memory_info().rss
         except ImportError:
             import resource
-            # Linux 上 ru_maxrss 的单位为 KiB。
             return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss * 1024
 
     def _sample_memory(self):
