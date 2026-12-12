@@ -201,7 +201,7 @@ def plot_mnn_fisher_comparison(overlap_result, distant_result, save_path):
 
 
 def plot_mnn_combined_comparison(non_overlap_result, overlap_result, distant_result, save_path):
-    """在同一个坐标系中比较 non-overlapping、overlapping 和 distant。"""
+    
     distant_total = sum(distant_result["cells"])
     distant_positive = sum(distant_result["mnn_cells"])
     p_values = []
