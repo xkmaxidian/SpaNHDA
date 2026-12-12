@@ -254,7 +254,7 @@ def evaluate_cell_type_transfer(source_expression, source_labels, target_express
     # confusion_normalized = confusion_matrix(target_labels, target_prediction, labels=class_names, normalize='true')
     # pd.DataFrame(confusion, index=class_names, columns=class_names).to_csv(output_dir + output_prefix + '_confusion_matrix.csv')
     # pd.DataFrame(confusion_normalized, index=class_names, columns=class_names).to_csv(output_dir + output_prefix + '_confusion_matrix_normalized.csv')
-    # # 中间为行归一化混淆矩阵，顶部和左侧分别显示预测、真实类别数量
+  
     # n_classes = len(class_names)
     # positions = np.arange(n_classes)
     # fig = plt.figure(figsize=(max(4.5, 0.8 * n_classes + 2), max(4.2, 0.7 * n_classes + 2)), facecolor='white')
